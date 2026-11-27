@@ -1,0 +1,9 @@
+{
+  "id": "image-search-embed",
+  "name": "Image Search and Embed",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Search Openverse and embed images in your notes with attribution.",
+  "author": "remriel",
+  "isDesktopOnly": false
+}
